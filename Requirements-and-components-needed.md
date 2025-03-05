@@ -31,7 +31,7 @@ And lastly, you could use a dome cover to protect your dome and camera from the 
 - a [servo motor](https://titanastro.com/store/SG90-Micro-Servo-p692218128)
 - some sort of dome cover
 
-We’ll discuss these components in more detail on the following Wiki pages.
+We’ll discuss these components in more detail below.
 
 ### Raspberry Pi
 
